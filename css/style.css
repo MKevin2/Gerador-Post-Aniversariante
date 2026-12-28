@@ -281,7 +281,10 @@ button:active {
 }
 
 @media (max-width: 760px) {
-  
+  .navbar {
+    margin: 30px 50px 0px 50px;
+  }
+
   .wrap { 
     grid-template-columns: 1fr; 
     padding: 50px; 
