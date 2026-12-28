@@ -1,0 +1,21 @@
+{
+  "name": "Gerador de Cartão de Aniversário",
+  "short_name": "Aniversário",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#871c1c",
+  "background_color": "#793232",
+  "display": "standalone"
+}
