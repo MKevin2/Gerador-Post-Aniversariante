@@ -217,6 +217,7 @@ button.ghost {
   color: #6b5b4e;
   background: #efe7dc;
   border-radius: 8px;
+  text-align: justify;
 }
 
 .preview-area { 
@@ -299,6 +300,7 @@ button:active {
   .controls h1 {
     order: 0;
     width: 100%;
+    text-align: center;
   }
 
   .field {
